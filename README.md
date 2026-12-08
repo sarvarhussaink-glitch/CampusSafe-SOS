@@ -9,8 +9,8 @@ PostgreSQL before showing any student, trusted-contact, or security data.
    use, or enter the same sections in the Streamlit Community Cloud secrets
    settings. Never commit real secrets.
 2. Configure a Google OAuth client. Set the redirect URI to
-   `https://<app-name>.streamlit.app/oauth2callback` and fill in the `[auth]`
-   values.
+   `https://campussafe-sos.streamlit.app/oauth2callback` and fill in the
+   `[auth]` values.
 3. Set `[database].url` to a PostgreSQL connection URL with
    `sslmode=require` or a stricter TLS mode. The database user needs permission
    to create the app's tables and indexes on first startup.
