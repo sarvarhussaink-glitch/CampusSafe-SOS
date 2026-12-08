@@ -1,0 +1,5 @@
+folium>=1.0
+psycopg[binary,pool]>=3.2
+streamlit>=1.54
+streamlit_folium>=0.28
+streamlit_js_eval>=1.0
